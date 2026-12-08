@@ -1,0 +1,141 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Orbitron";
+  src: url("./assets/fonts/orbitron/static/orbitron-800.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./assets/fonts/jetbrains-mono/static/jetbrains-mono-400.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./assets/fonts/jetbrains-mono/static/jetbrains-mono-700.ttf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --neutral-950: hsl(214 37% 4%);
+  --neutral-900: hsl(210 39% 7%);
+  --neutral-800: hsl(211 30% 13%);
+  --neutral-700: hsl(211 22% 24%);
+  --neutral-600: hsl(210 18% 42%);
+  --neutral-500: hsl(211 14% 50%);
+  --neutral-400: hsl(211 13% 55%);
+  --neutral-300: hsl(211 18% 68%);
+  --neutral-100: hsl(208 49% 92%);
+  --neutral-50: hsl(204 60% 97%);
+
+  --lime-500: hsl(77 90% 59%);
+  --lime-700: hsl(77 67% 39%);
+  --lime-a60: hsl(77 90% 59% / 0.6);
+  --lime-a40: hsl(77 90% 59% / 0.4);
+
+  --red-400: hsl(4 100% 74%);
+  --amber-400: hsl(40 100% 65%);
+  --navy-950: hsl(214 60% 2%);
+
+  --font-display: "Orbitron", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+body {
+  background-color: var(--neutral-950);
+  font-family: var(--font-mono);
+  font-weight: 400;
+}
+
+section {
+  display: flex;
+  width: 80%;
+  height: 100vh;
+  margin: 0px auto;
+}
+section > div {
+  flex: 1;
+}
+#logo {
+  background-image: url("./assets/images/logo.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: clamp(120px, 30vw, 170px);
+  aspect-ratio: 4 / 1;
+  display: block;
+}
+
+.left-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 4rem;
+  gap: 20px;
+}
+.content {
+  border-bottom: 1px solid var(--neutral-600);
+}
+.content h1 {
+  font-size: 4rem;
+  line-height: 1.111;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--neutral-50);
+  font-family: var(--font-display);
+}
+.content h1::before {
+  content: "//";
+  color: var(--lime-500);
+}
+
+.content span {
+  color: var(--neutral-400);
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+}
+
+.display-info {
+  width: 100%;
+  color: var(--neutral-400);
+}
+.display-info div {
+  display: flex;
+  justify-content: space-between;
+}
+.display-info #user {
+  color: var(--neutral-50);
+  margin: 0.8rem 0;
+}
+
+.display-info .check-list {
+  list-style: none;
+}
+.check-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0.5rem 0;
+}
+.check-list li .line {
+  flex: 1;
+  border-top: 1px dotted var(--neutral-700);
+}
+.check-list li span:first-child {
+  text-transform: uppercase;
+}
